@@ -1,0 +1,132 @@
+[
+  {
+    "code": "K01",
+    "name": "RAM bermasalah",
+    "description": "Modul memori (RAM) rusak, kotor, atau tidak terpasang dengan baik.",
+    "solutions": [
+      "Bersihkan kontak (emas) RAM dengan penghapus karet atau alkohol isopropil",
+      "Pasang ulang RAM atau coba di slot lain",
+      "Uji RAM satu per satu (jika ada lebih dari satu) atau jalankan Windows Memory Diagnostic",
+      "Ganti RAM jika tetap bermasalah"
+    ]
+  },
+  {
+    "code": "K02",
+    "name": "Hard disk/SSD bermasalah",
+    "description": "Media penyimpanan mengalami bad sector, kerusakan fisik, atau terdeteksi tidak sehat.",
+    "solutions": [
+      "Segera backup data penting",
+      "Cek status kesehatan drive dengan tools SMART (misalnya CrystalDiskInfo)",
+      "Jalankan CHKDSK untuk memeriksa bad sector",
+      "Ganti hard disk/SSD jika status tidak sehat"
+    ]
+  },
+  {
+    "code": "K03",
+    "name": "Overheating (kipas/pasta termal)",
+    "description": "Pendinginan tidak optimal karena debu, kipas lemah, atau thermal paste mengering.",
+    "solutions": [
+      "Matikan laptop dan bersihkan ventilasi serta kipas dari debu",
+      "Ganti thermal paste pada prosesor/GPU",
+      "Gunakan cooling pad dan letakkan laptop di permukaan datar",
+      "Ganti kipas jika berputar lemah atau berbunyi kasar"
+    ]
+  },
+  {
+    "code": "K04",
+    "name": "Baterai drop/rusak",
+    "description": "Kapasitas baterai menurun drastis karena usia pakai atau siklus pengisian.",
+    "solutions": [
+      "Cek battery health (powercfg /batteryreport pada Windows)",
+      "Kalibrasi baterai dengan siklus pengisian penuh dan pemakaian hingga habis",
+      "Ganti baterai dengan yang kompatibel dan berkualitas baik"
+    ]
+  },
+  {
+    "code": "K05",
+    "name": "Charger/adaptor/port DC rusak",
+    "description": "Adaptor, kabel, atau port DC tidak menyalurkan daya dengan baik.",
+    "solutions": [
+      "Coba charger lain dengan spesifikasi voltase yang sama",
+      "Periksa kabel dan konektor dari retak atau kendur",
+      "Periksa port DC pada laptop dari kerusakan",
+      "Ganti adaptor atau perbaiki port DC di tempat servis"
+    ]
+  },
+  {
+    "code": "K06",
+    "name": "VGA/GPU bermasalah",
+    "description": "Kartu grafis atau chip grafis mengalami gangguan driver maupun kerusakan fisik.",
+    "solutions": [
+      "Update atau instal ulang driver grafis (gunakan DDU untuk pembersihan)",
+      "Pantau suhu GPU dan pastikan pendinginan baik",
+      "Sambungkan monitor eksternal untuk menguji output grafis",
+      "Servis chip grafis (reflow/reballing) di teknisi jika kerusakan fisik"
+    ]
+  },
+  {
+    "code": "K07",
+    "name": "Layar LCD/kabel fleksibel rusak",
+    "description": "Panel layar, backlight, atau kabel fleksibel penghubung layar mengalami gangguan.",
+    "solutions": [
+      "Sambungkan monitor eksternal untuk memastikan masalah ada di layar",
+      "Senter layar dari sudut miring untuk memeriksa apakah backlight mati",
+      "Periksa kabel fleksibel dan engsel di teknisi",
+      "Ganti kabel fleksibel atau panel layar"
+    ]
+  },
+  {
+    "code": "K08",
+    "name": "Motherboard bermasalah",
+    "description": "Papan induk mengalami gangguan komponen (IC, jalur daya, atau kapasitor).",
+    "solutions": [
+      "Lepas baterai dan charger, tekan tombol power 30 detik lalu coba nyalakan kembali",
+      "Lepas komponen tambahan (RAM, drive) dan uji satu per satu untuk menyingkirkan penyebab lain",
+      "Bawa ke teknisi servis, karena diagnosis board membutuhkan alat khusus"
+    ]
+  },
+  {
+    "code": "K09",
+    "name": "Sistem operasi corrupt",
+    "description": "File sistem operasi rusak akibat update gagal, mati mendadak, atau file hilang.",
+    "solutions": [
+      "Jalankan Startup Repair dari Windows Recovery Environment",
+      "Jalankan perintah sfc /scannow dan DISM untuk memperbaiki file sistem",
+      "Lakukan System Restore ke titik sebelumnya",
+      "Instal ulang sistem operasi setelah backup data"
+    ]
+  },
+  {
+    "code": "K10",
+    "name": "Malware/virus",
+    "description": "Perangkat lunak berbahaya mengganggu performa dan perilaku sistem.",
+    "solutions": [
+      "Putuskan koneksi internet lalu jalankan scan penuh antivirus",
+      "Copot program asing yang tidak dikenal dari Control Panel",
+      "Reset pengaturan browser dan hapus ekstensi mencurigakan",
+      "Instal ulang sistem operasi jika infeksi tidak bersih"
+    ]
+  },
+  {
+    "code": "K11",
+    "name": "Keyboard/touchpad rusak",
+    "description": "Keyboard atau touchpad mengalami gangguan fisik, kotor, atau driver bermasalah.",
+    "solutions": [
+      "Bersihkan keyboard dari debu dan cairan dengan hati-hati",
+      "Update atau instal ulang driver keyboard/touchpad",
+      "Uji dengan keyboard eksternal untuk memastikan kerusakan",
+      "Ganti keyboard atau touchpad jika rusak fisik"
+    ]
+  },
+  {
+    "code": "K12",
+    "name": "Modul Wi-Fi bermasalah",
+    "description": "Kartu Wi-Fi, antena, atau driver jaringan nirkabel mengalami gangguan.",
+    "solutions": [
+      "Pastikan Wi-Fi dan mode pesawat tidak dimatikan",
+      "Update atau instal ulang driver Wi-Fi",
+      "Reset pengaturan jaringan (netsh winsock reset)",
+      "Periksa atau ganti kartu Wi-Fi serta kabel antena di teknisi"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "code": "G01",
+    "name": "Laptop tidak menyala sama sekali (tanpa lampu indikator)"
+  },
+  {
+    "code": "G02",
+    "name": "Lampu indikator menyala tetapi layar tidak menampilkan apa pun"
+  },
+  {
+    "code": "G03",
+    "name": "Bunyi beep berulang saat dinyalakan"
+  },
+  {
+    "code": "G04",
+    "name": "Sering muncul blue screen (BSOD)"
+  },
+  {
+    "code": "G05",
+    "name": "Restart/mati sendiri secara tiba-tiba"
+  },
+  {
+    "code": "G06",
+    "name": "Bodi laptop terasa sangat panas"
+  },
+  {
+    "code": "G07",
+    "name": "Kipas berisik atau berputar kencang terus-menerus"
+  },
+  {
+    "code": "G08",
+    "name": "Performa sangat lambat/lemot"
+  },
+  {
+    "code": "G09",
+    "name": "Booting/membuka file sangat lama atau terdengar bunyi klik dari hard disk"
+  },
+  {
+    "code": "G10",
+    "name": "Muncul pesan \"No bootable device\" / \"Operating system not found\""
+  },
+  {
+    "code": "G11",
+    "name": "Baterai cepat habis"
+  },
+  {
+    "code": "G12",
+    "name": "Laptop hanya hidup saat charger tersambung"
+  },
+  {
+    "code": "G13",
+    "name": "Indikator charging tidak menyala / baterai tidak terisi"
+  },
+  {
+    "code": "G14",
+    "name": "Layar bergaris, berkedip, atau muncul artefak"
+  },
+  {
+    "code": "G15",
+    "name": "Layar gelap, tetapi masih terlihat bayangan samar"
+  },
+  {
+    "code": "G16",
+    "name": "Layar berkedip atau mati saat engsel digerakkan"
+  },
+  {
+    "code": "G17",
+    "name": "Muncul iklan/popup tidak wajar atau program asing"
+  },
+  {
+    "code": "G18",
+    "name": "Windows gagal booting / terjebak loop perbaikan otomatis"
+  },
+  {
+    "code": "G19",
+    "name": "Sebagian tombol keyboard tidak berfungsi / kursor bergerak sendiri"
+  },
+  {
+    "code": "G20",
+    "name": "Wi-Fi tidak terdeteksi atau sering terputus"
+  }
+]

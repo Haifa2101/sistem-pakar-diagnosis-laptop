@@ -1,0 +1,248 @@
+[
+  {
+    "id": "R01",
+    "if_symptom": "G03",
+    "then_damage": "K01",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R02",
+    "if_symptom": "G04",
+    "then_damage": "K01",
+    "cf_expert": 0.6
+  },
+  {
+    "id": "R03",
+    "if_symptom": "G02",
+    "then_damage": "K01",
+    "cf_expert": 0.5
+  },
+  {
+    "id": "R04",
+    "if_symptom": "G05",
+    "then_damage": "K01",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R05",
+    "if_symptom": "G08",
+    "then_damage": "K01",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R06",
+    "if_symptom": "G09",
+    "then_damage": "K02",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R07",
+    "if_symptom": "G10",
+    "then_damage": "K02",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R08",
+    "if_symptom": "G04",
+    "then_damage": "K02",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R09",
+    "if_symptom": "G08",
+    "then_damage": "K02",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R10",
+    "if_symptom": "G18",
+    "then_damage": "K02",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R11",
+    "if_symptom": "G06",
+    "then_damage": "K03",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R12",
+    "if_symptom": "G07",
+    "then_damage": "K03",
+    "cf_expert": 0.7
+  },
+  {
+    "id": "R13",
+    "if_symptom": "G05",
+    "then_damage": "K03",
+    "cf_expert": 0.6
+  },
+  {
+    "id": "R14",
+    "if_symptom": "G08",
+    "then_damage": "K03",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R15",
+    "if_symptom": "G11",
+    "then_damage": "K04",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R16",
+    "if_symptom": "G12",
+    "then_damage": "K04",
+    "cf_expert": 0.7
+  },
+  {
+    "id": "R17",
+    "if_symptom": "G05",
+    "then_damage": "K04",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R18",
+    "if_symptom": "G13",
+    "then_damage": "K05",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R19",
+    "if_symptom": "G01",
+    "then_damage": "K05",
+    "cf_expert": 0.5
+  },
+  {
+    "id": "R20",
+    "if_symptom": "G12",
+    "then_damage": "K05",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R21",
+    "if_symptom": "G14",
+    "then_damage": "K06",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R22",
+    "if_symptom": "G04",
+    "then_damage": "K06",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R23",
+    "if_symptom": "G02",
+    "then_damage": "K06",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R24",
+    "if_symptom": "G06",
+    "then_damage": "K06",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R25",
+    "if_symptom": "G16",
+    "then_damage": "K07",
+    "cf_expert": 0.9
+  },
+  {
+    "id": "R26",
+    "if_symptom": "G15",
+    "then_damage": "K07",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R27",
+    "if_symptom": "G14",
+    "then_damage": "K07",
+    "cf_expert": 0.5
+  },
+  {
+    "id": "R28",
+    "if_symptom": "G02",
+    "then_damage": "K07",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R29",
+    "if_symptom": "G01",
+    "then_damage": "K08",
+    "cf_expert": 0.5
+  },
+  {
+    "id": "R30",
+    "if_symptom": "G02",
+    "then_damage": "K08",
+    "cf_expert": 0.4
+  },
+  {
+    "id": "R31",
+    "if_symptom": "G05",
+    "then_damage": "K08",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R32",
+    "if_symptom": "G13",
+    "then_damage": "K08",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R33",
+    "if_symptom": "G03",
+    "then_damage": "K08",
+    "cf_expert": 0.2
+  },
+  {
+    "id": "R34",
+    "if_symptom": "G18",
+    "then_damage": "K09",
+    "cf_expert": 0.8
+  },
+  {
+    "id": "R35",
+    "if_symptom": "G04",
+    "then_damage": "K09",
+    "cf_expert": 0.5
+  },
+  {
+    "id": "R36",
+    "if_symptom": "G08",
+    "then_damage": "K09",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R37",
+    "if_symptom": "G17",
+    "then_damage": "K10",
+    "cf_expert": 0.9
+  },
+  {
+    "id": "R38",
+    "if_symptom": "G08",
+    "then_damage": "K10",
+    "cf_expert": 0.5
+  },
+  {
+    "id": "R39",
+    "if_symptom": "G18",
+    "then_damage": "K10",
+    "cf_expert": 0.3
+  },
+  {
+    "id": "R40",
+    "if_symptom": "G19",
+    "then_damage": "K11",
+    "cf_expert": 0.9
+  },
+  {
+    "id": "R41",
+    "if_symptom": "G20",
+    "then_damage": "K12",
+    "cf_expert": 0.9
+  }
+]
